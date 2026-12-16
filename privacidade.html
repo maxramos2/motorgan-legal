@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Motorgan</title>
+  <style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #0A0E14; color: #E2E8F0; line-height: 1.65;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 48px; }
+  header {
+    background: #10161F; border: 1px solid #243042; border-left: 5px solid #00E676;
+    border-radius: 14px; padding: 20px 22px; margin-bottom: 20px;
+  }
+  .brand { font-size: 13px; font-weight: 800; color: #00E676; letter-spacing: 0.7px; text-transform: uppercase; }
+  h1 { margin: 6px 0 6px; font-size: 24px; color: #FFFFFF; }
+  .meta { font-size: 13px; color: #94A3B8; margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 22px; }
+  nav a {
+    text-decoration: none; color: #CBD5E1; background: #131B26;
+    border: 1px solid #293548; border-radius: 9px; padding: 8px 13px;
+    font-size: 13px; font-weight: 700;
+  }
+  nav a.active, nav a:hover { border-color: #00E676; color: #00E676; background: #0E231B; }
+  section.card {
+    background: #10161F; border: 1px solid #243042; border-radius: 14px;
+    padding: 18px 20px; margin-bottom: 14px;
+  }
+  h2 { margin: 0 0 8px; font-size: 16px; color: #00E676; }
+  p, li { font-size: 14.5px; color: #D8E0EA; margin: 6px 0; }
+  ul { padding-left: 20px; }
+  .highlight {
+    background: #0D231B; border: 1px solid #166534; border-radius: 10px;
+    padding: 13px 15px; margin: 10px 0; color: #ECFDF5;
+  }
+  .btn {
+    display: inline-block; margin-top: 10px; text-decoration: none;
+    background: #00E676; color: #032212; font-weight: 800; font-size: 14px;
+    padding: 11px 18px; border-radius: 10px;
+  }
+  a.mail { color: #34D399; font-weight: 700; }
+  footer {
+    margin-top: 26px; padding-top: 14px; border-top: 1px solid #1E293B;
+    font-size: 12.5px; color: #64748B; text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Motorgan • br.com.motorgan.app</div>
+      <h1>Política de Privacidade</h1>
+      <p class="meta">Google Play & LGPD (Lei nº 13.709/2018) • Última atualização: 15/12/2026 • Suporte: <a class="mail" href="mailto:motorganapp@gmail.com">motorganapp@gmail.com</a></p>
+    </header>
+    <nav>
+      <a href="index.html">Central Legal</a>
+      <a href="privacidade.html" class="active">Política de Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+      <a href="excluir-dados.html">Exclusão de Dados (LGPD)</a>
+    </nav>
+    
+<section class="card">
+  <h2>1. Quem somos e escopo</h2>
+  <p>Esta Política de Privacidade aplica-se ao aplicativo Android <strong>Motorgan</strong> (<code>br.com.motorgan.app</code>). Nosso compromisso é oferecer cálculos de rentabilidade em tempo real com máxima privacidade e transparência, em conformidade com a Lei Geral de Proteção de Dados Pessoais (<strong>LGPD — Lei nº 13.709/2018</strong>) e com as Políticas do Programa para Desenvolvedores da Google Play.</p>
+</section>
+<section class="card">
+  <h2>2. Processamento local e relatórios anônimos de falhas</h2>
+  <p>Toda a leitura de ofertas (OCR), cálculo de rentabilidade, configurações do veículo e histórico de corridas do Motorgan ocorrem exclusivamente no aparelho do motorista (SQLite e SharedPreferences). Nenhuma imagem de tela, oferta, endereço ou dado pessoal de passageiro é transmitido para servidores externos. Apenas em caso de erro crítico ou travamento na versão de produção, o aplicativo pode enviar um relatório técnico anônimo via <strong>Google Firebase Crashlytics</strong> (contendo apenas marca/modelo, versão do Android e pilha técnica do erro) para correção de bugs em campo.</p>
+</section>
+<section class="card">
+  <h2>3. Divulgação sobre a API AccessibilityService do Android</h2>
+  <div class="highlight">
+    O Motorgan utiliza a <strong>AccessibilityService API</strong> do Android <strong>exclusivamente</strong> quando ativada pelo usuário e enquanto o monitoramento está ligado, com a única finalidade de ler em tempo real os dados da oferta exibida na tela dos aplicativos selecionados (Uber, 99, inDrive, iFood, 99 Food e Keeta) — valor bruto, distância, tempo estimado, nota do passageiro e endereços — para calcular R$/km, R$/h, lucro líquido e alertas na Caixa de Monitoramento.
+  </div>
+  <ul>
+    <li><strong>Pausa automática:</strong> o leitor não analisa aplicativos bancários, mensagens (WhatsApp), senhas ou qualquer app fora da lista selecionada pelo motorista.</li>
+    <li><strong>Sem coleta pessoal:</strong> não coletamos, armazenamos em nuvem nem compartilhamos nomes, telefones ou dados pessoais de passageiros.</li>
+    <li><strong>Leitura estritamente passiva:</strong> o Motorgan <strong>não</strong> toca na tela e <strong>não</strong> aceita ou recusa corridas automaticamente.</li>
+    <li><strong>Revogação imediata:</strong> o motorista pode desligar a permissão a qualquer momento nas Configurações de Acessibilidade do Android.</li>
+  </ul>
+</section>
+<section class="card">
+  <h2>4. Projeção de tela (somente Android 7 a 10)</h2>
+  <p>Em aparelhos com Android 7 a 10 — nos quais o sistema operacional ainda não dispunha de captura nativa via Acessibilidade — o aplicativo solicita consentimento explícito para projeção temporária de tela exclusivamente para reconhecimento óptico de caracteres (OCR) offline em memória. O Motorgan não grava vídeos, não grava áudio e não salva capturas de tela na galeria.</p>
+</section>
+<section class="card">
+  <h2>5. Compartilhamento de dados e suporte voluntário</h2>
+  <p>Não vendemos, alugamos nem compartilhamos dados pessoais com terceiros ou redes de publicidade. Além da telemetria estritamente técnica e anônima de travamentos (Firebase Crashlytics, sem conteúdo de tela nem identificação pessoal), o único envio externo ocorre quando o próprio usuário escolhe voluntariamente encaminhar um resumo técnico de diagnóstico em <em>Ajuda &amp; Suporte</em> para o e-mail <a class="mail" href="mailto:motorganapp@gmail.com">motorganapp@gmail.com</a>.</p>
+</section>
+<section class="card">
+  <h2>6. Direitos do titular (LGPD — Art. 18) e Encarregado / Contato</h2>
+  <p>Em conformidade com a Lei nº 13.709/2018 (LGPD), você pode consultar, corrigir ou excluir seus dados locais diretamente no aplicativo a qualquer momento (veja a página <a class="mail" href="excluir-dados.html">Exclusão de Dados</a>) ou enviar solicitações para <a class="mail" href="mailto:motorganapp@gmail.com">motorganapp@gmail.com</a>. Responderemos em até 15 dias.</p>
+</section>
+
+    <footer>
+      Motorgan (br.com.motorgan.app) • Conformidade Google Play &amp; LGPD (Lei nº 13.709/2018) • Contato: <a class="mail" href="mailto:motorganapp@gmail.com">motorganapp@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
